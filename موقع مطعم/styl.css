@@ -1,0 +1,57 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: right;
+    scroll-behavior: smooth;
+}
+
+/* تعويض ارتفاع شريط التنقل الثابت في الأعلى */
+.hero-section {
+    padding-top: 56px;
+}
+
+/* تنسيق صور عرض الشرائح (Carousel) */
+.carousel-item img {
+    height: 80vh;
+    object-fit: cover;
+    filter: brightness(0.75);
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 10px;
+    padding: 20px;
+    bottom: 15%;
+}
+
+/* تنسيق بطاقات قائمة الطعام */
+.menu-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.menu-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* تنسيق مربعات المميزات في قسم قصتنا */
+.feature-box {
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.feature-box:hover {
+    background-color: #e9ecef !important;
+}
